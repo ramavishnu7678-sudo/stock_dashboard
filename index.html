@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced Stock Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>TradeX</h2>
+    <nav>
+      <a>Dashboard</a>
+      <a>Markets</a>
+      <a>Portfolio</a>
+      <a>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="topbar">
+      <h1>Market Overview</h1>
+      <div class="actions">
+        <input id="stockInput" placeholder="AAPL / TSLA">
+        <button onclick="addStock()">+</button>
+        <button onclick="toggleDark()">🌙</button>
+      </div>
+    </header>
+
+    <!-- Cards -->
+    <section class="cards" id="cards"></section>
+
+    <!-- Chart -->
+    <section class="chart-box">
+      <canvas id="chart"></canvas>
+    </section>
+
+    <!-- Table -->
+    <section class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Price</th>
+            <th>Change</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="table"></tbody>
+      </table>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+<aside class="sidebar">
+  <h2>TradeX</h2>
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="markets.html">Markets</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+</aside>
+</body>
+</html>
